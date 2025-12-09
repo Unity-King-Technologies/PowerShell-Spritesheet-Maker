@@ -25,8 +25,7 @@ This tool is created and maintained by **UnityKing.com** as part of our automati
 For a complete tutorial, examples, and detailed explanation, visit the full article:
 
  **Full Article on UnityKing.com:**  
-**https://unityking.com/sprite-sheet-generator-powershell-guide**  
-*(Replace with your actual post URL when ready.)*
+**https://unityking.com/automate-the-workflow-with-powershell-create-image-collages-in-seconds/**  
 
 ---
 
